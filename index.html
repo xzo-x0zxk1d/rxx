@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RXX Executor - Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0000 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            color: #ff0000;
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #ccc;
+            letter-spacing: 1px;
+        }
+
+        .version-board {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        .version-card {
+            background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+            border: 2px solid #ff0000;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .version-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 0, 0, 0.1) 0%, transparent 70%);
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .version-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 0, 0, 0.4);
+            border-color: #ff3333;
+        }
+
+        .version-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .version-number {
+            font-size: 2em;
+            color: #ff0000;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .version-info {
+            color: #aaa;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff0000, #cc0000);
+            color: #fff;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background: linear-gradient(135deg, #ff3333, #ff0000);
+            box-shadow: 0 8px 25px rgba(255, 0, 0, 0.5);
+            transform: scale(1.05);
+        }
+
+        .download-btn:active {
+            transform: scale(0.98);
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #ff0000;
+            color: #fff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RXX EXECUTOR</h1>
+        <p class="subtitle">Download Your Version</p>
+    </header>
+
+    <div class="version-board">
+        <div class="version-card">
+            <div class="version-content">
+                <span class="badge">LATEST</span>
+                <div class="version-number">Version 1.0</div>
+                <div class="version-info">
+                    <p>✓ Full features included</p>
+                    <p>✓ Optimized performance</p>
+                    <p>✓ Latest updates</p>
+                </div>
+                <a href="https://download1075.mediafire.com/ndtg6zpbjikgvaHHfDzVPtM_pQ2eRtkUwyrhLhtm_26214GqDhNlMZlZvbRHyPRrDY5iEU5K22vIsbWNjq7u5GJDCJfCQsZNQFBmV0vdiSDBkYAwLrI1zO2OC8ShyF4lr_z67SBup4FHKVJqVee2AYnHiestATUyWOW5FTgXpRcR-XE/qhv1oa941pnndm9/rxxEXECUTOUR.zip" class="download-btn">DOWNLOAD</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 RXX Executor. All rights reserved.</p>
+    </footer>
+</body>
+</html>
